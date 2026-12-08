@@ -19,42 +19,6 @@ api = "0.10"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:402162aad30af47e60dbd767fb2e64ca394ace9727ba1f40283641f1d1b91657"
-    cpe = "cpe:2.3:a:upx_project:upx:5.2.1:*:*:*:*:*:*:*"
-    id = "upx"
-    name = "UPX (The Ultimate Packer for eXecutables)"
-    os = "linux"
-    purl = "pkg:generic/upx@5.2.1?arch=amd64"
-    source = "https://github.com/upx/upx/archive/refs/tags/v5.2.1.tar.gz"
-    source-checksum = "sha256:fb3dd4e9d6fe0bf774f71067696c08dfe10045af71d386cc54e8201b66e7e491"
-    stacks = ["*"]
-    uri = "https://github.com/upx/upx/releases/download/v5.2.1/upx-5.2.1-amd64_linux.tar.xz"
-    version = "5.2.1"
-
-    [[metadata.dependencies.licenses]]
-      type = "GPL-2.0-or-later"
-      uri = "https://github.com/upx/upx/blob/devel/LICENSE"
-
-  [[metadata.dependencies]]
-    arch = "arm64"
-    checksum = "sha256:a72d112c5970a904a31da0b9c84f919bc16b9a311787c12245508544a78c7d36"
-    cpe = "cpe:2.3:a:upx_project:upx:5.2.1:*:*:*:*:*:*:*"
-    id = "upx"
-    name = "UPX (The Ultimate Packer for eXecutables)"
-    os = "linux"
-    purl = "pkg:generic/upx@5.2.1?arch=arm64"
-    source = "https://github.com/upx/upx/archive/refs/tags/v5.2.1.tar.gz"
-    source-checksum = "sha256:fb3dd4e9d6fe0bf774f71067696c08dfe10045af71d386cc54e8201b66e7e491"
-    stacks = ["*"]
-    uri = "https://github.com/upx/upx/releases/download/v5.2.1/upx-5.2.1-arm64_linux.tar.xz"
-    version = "5.2.1"
-
-    [[metadata.dependencies.licenses]]
-      type = "GPL-2.0-or-later"
-      uri = "https://github.com/upx/upx/blob/devel/LICENSE"
-
-  [[metadata.dependencies]]
-    arch = "amd64"
     checksum = "sha256:79cea8a50b6fa102d10c7b79a419cd77dead3cc2d78661de2dc5e5815dc505c1"
     cpe = "cpe:2.3:a:upx_project:upx:5.3.0:*:*:*:*:*:*:*"
     id = "upx"
@@ -86,6 +50,44 @@ api = "0.10"
     stacks = ["*"]
     uri = "https://github.com/upx/upx/releases/download/v5.3.0/upx-5.3.0-arm64_linux.tar.xz"
     version = "5.3.0"
+
+    [[metadata.dependencies.licenses]]
+      type = "GPL-2.0-or-later"
+      uri = "https://github.com/upx/upx/blob/devel/LICENSE"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:a559745c9de96101f77cab4a71c396556181b748fcade73e51cc5a6268dcecad"
+    cpe = "cpe:2.3:a:upx_project:upx:5.3.1:*:*:*:*:*:*:*"
+    id = "upx"
+    name = "UPX (The Ultimate Packer for eXecutables)"
+    os = "linux"
+    purl = "pkg:generic/upx@5.3.1?arch=amd64"
+    sha256 = "a559745c9de96101f77cab4a71c396556181b748fcade73e51cc5a6268dcecad"
+    source = "https://github.com/upx/upx/archive/refs/tags/v5.3.1.tar.gz"
+    source-checksum = "sha256:8dd890056db5769bcf159fee714cf165f8768a7dedb7aa004b6f28d15988c83c"
+    stacks = ["*"]
+    uri = "https://github.com/upx/upx/releases/download/v5.3.1/upx-5.3.1-amd64_linux.tar.xz"
+    version = "5.3.1"
+
+    [[metadata.dependencies.licenses]]
+      type = "GPL-2.0-or-later"
+      uri = "https://github.com/upx/upx/blob/devel/LICENSE"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:e227cff8f0458b9754c9fa8747d094237b34be0ad5466d6fc89d7cee542963a8"
+    cpe = "cpe:2.3:a:upx_project:upx:5.3.1:*:*:*:*:*:*:*"
+    id = "upx"
+    name = "UPX (The Ultimate Packer for eXecutables)"
+    os = "linux"
+    purl = "pkg:generic/upx@5.3.1?arch=arm64"
+    sha256 = "e227cff8f0458b9754c9fa8747d094237b34be0ad5466d6fc89d7cee542963a8"
+    source = "https://github.com/upx/upx/archive/refs/tags/v5.3.1.tar.gz"
+    source-checksum = "sha256:8dd890056db5769bcf159fee714cf165f8768a7dedb7aa004b6f28d15988c83c"
+    stacks = ["*"]
+    uri = "https://github.com/upx/upx/releases/download/v5.3.1/upx-5.3.1-arm64_linux.tar.xz"
+    version = "5.3.1"
 
     [[metadata.dependencies.licenses]]
       type = "GPL-2.0-or-later"
