@@ -1,12 +1,12 @@
 module github.com/paketo-buildpacks/upx/v3
 
-go 1.26.6
+go 1.27
 
 require (
 	github.com/buildpacks/libcnb/v2 v2.1.0
 	github.com/dmikusa/bptest v0.0.1
-	github.com/onsi/gomega v1.44.0
-	github.com/paketo-buildpacks/libpak/v2 v2.2.0
+	github.com/onsi/gomega v1.45.0
+	github.com/paketo-buildpacks/libpak/v2 v2.3.0
 	github.com/sclevine/spec v1.4.0
 )
 
@@ -25,6 +25,6 @@ require (
 	github.com/xi2/xz v0.0.0-20171230120015-48954b6210f8 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/net v0.63.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 )
